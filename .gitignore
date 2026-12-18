@@ -1,0 +1,15 @@
+# Editor backups and swap files (vim, emacs, nano)
+*.swp
+*.swo
+*~
+\#*\#
+.\#*
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Accidental temporary files / logs
+*.tmp
+*.log
+*.part
