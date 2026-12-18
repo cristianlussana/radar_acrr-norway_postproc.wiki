@@ -1,8 +1,8 @@
 ### radar_acrr-norway_postproc
-* [[Home]]
-* [[Reproduce the Archive|Reproduce-the-Archive]]
-* [[Update with Future Data|Update-with-Future-Data]]
-* [[Outputs and Pitfalls|Outputs-and-Pitfalls]]
+* [[Home|home]]
+* [[Reproduce the Archive|reproduce_the_archive]]
+* [[Update with Future Data|update_with_future_data]]
+* [[Outputs and Pitfalls|outputs_and_pitfalls]]
 
 ### Links
 * [GitHub Repository](https://github.com/cristianlussana/radar_acrr-norway_postproc)
