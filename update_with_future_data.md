@@ -1,6 +1,6 @@
 # Update with Future Data
 
-There is no automated update script yet. Below is the manual recipe using the current code (Appendix A.7) and the recommended two-stream design if regular updates are built later (Appendix B).
+There is no automated update script yet. Below is the manual recipe using the current code and the recommended two-stream design if regular updates are built later.
 
 ## Manual Update (Current Code)
 First, extend the task ranges (`#$ -t 1-204` and `#$ -t 1-17`) in `jobs/*.sh` to cover the new months/years.
@@ -31,7 +31,7 @@ First, extend the task ranges (`#$ -t 1-204` and `#$ -t 1-17`) in `jobs/*.sh` to
 
 If a known network event happens (new radar, blanked sector, radar retired), add it to `FORCED_BOUNDARIES` in `src/acrr_norway/static.py` instead of waiting for automatic detection (3–4 month delay).
 
-## Recommended Future Design: Two Streams (Appendix B)
+## Recommended Future Design: Two Streams
 Not yet implemented. Needed only if operational/NRT predictors are required; for ML training alone, a yearly reprocessing is enough.
 
 * **Stream 1 — Daily NRT (`nrt/`):**

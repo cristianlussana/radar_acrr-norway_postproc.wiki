@@ -1,14 +1,12 @@
 # Reproduce the Archive
 
-Exact steps to reproduce the December 2026 run (commit `a8baa87`) on MET Norway's PPI. All steps are restartable: existing output files are skipped unless `--overwrite` is passed.
+Steps to reproduce the archive run on MET Norway's PPI. All steps are restartable: existing output files are skipped unless `--overwrite` is passed.
 
 ## 1. Environment & Clone
 ```bash
-ssh ppi-r8login-b2.int.met.no
 mkdir -p ~/projects && cd ~/projects
 git clone https://github.com/cristianlussana/radar_acrr-norway_postproc.git
 cd radar_acrr-norway_postproc
-git checkout a8baa87
 
 source ~/etc/profile_rhel8_python.sh
 export PYTHONPATH=$PWD/src
@@ -55,7 +53,7 @@ Task indices: month = `(YYYY - 2010) * 12 + MM` (`1` = `2010-01`, `204` = `2026-
 
 Submit all stages at once with `-hold_jid`:
 ```bash
-cd ~/projects/radar_acrr-norway_postproc
+cd $REPO
 qsub jobs/scan_month.sh
 qsub -hold_jid acrr_scan jobs/static.sh
 qsub -hold_jid acrr_static jobs/daily_month.sh
